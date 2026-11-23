@@ -82,6 +82,7 @@ PocektBase: A backend built for simple and quick connection to game data and pla
     * Found out that the the previous installation of pocketbase wasn't the version nor did was it the type of pocketbase I needed for my Js background.
     * [PocketBase](https://pocketbase.io/)
     * [PocketBase Database](https://pocketbase.io/docs/js-database/)
+    * [PocketBase reading and writing files](https://pocketbase.io/docs/js-filesystem/)
 
 
 ## Challenges 

@@ -64,8 +64,40 @@ PocektBase: A backend built for simple and quick connection to game data and pla
 * Why don't all tools have some kind of automatic connection to github
 * How can I make it so later on if I want to connect more tools to github it is easier
 
-### X/X/XX:
-* Text
+### 11/16-17/2026:
+* GoDot: Trying to add GoDot to my github Repository?
+    * Fixed the issue which was using the correct version
+    * note to self that GoDot .NET is a very different version of GoDot
+    * Was able to connect and start beginning to tinker on GoDot
+    * Began learning the GDscript from **Free Code Camp**
+    * [Research](https://www.reddit.com/r/godot/comments/1027ngs/how_do_i_go_about_learning_gdscript/)
+    * [Gdscript](https://school.gdquest.com/courses/learn_2d_gamedev_godot_4/learn_gdscript/learn_gdscript_app)
+    * [GoDot](https://godotengine.org/)
+
+
+### 11/18-19/2026
+* PocketBase: PocketBase downloaded?
+    * Being the goat that it was, was easily downloaded and cloned into my repository was incorrect
+    * with the help of the internet, Mr.Mueller, and School IT guy did my Pocketbase began working in some kind of solution or direction for me.
+    * Found out that the the previous installation of pocketbase wasn't the version nor did was it the type of pocketbase I needed for my Js background.
+    * [PocketBase](https://pocketbase.io/)
+    * [PocketBase Database](https://pocketbase.io/docs/js-database/)
+
+
+## Challenges 
+* In most cases I did find an answer it was blocked behind the laptops admin password from accessing a key part of connecting my GoDot and Pocket Base.
+* During this was a moment of brain fog for I was waiting on my partner on feedback on how to connect PocketBase and NextJs since they can work hand in hand without much issue for what's i've researched.
+### AHA moments
+* The documents and forums on the websites of the or on the tools were quite useful outlets of my fustration for it was a sturggle getting each and everyone of these tools to work.
+* Asking people on Slack and my very trusty friend Mr.Mueller and on what to do let me know of plugins and extensions on GoDot and Visual Code Studio
+### Things to do next time 
+* Reserch on youtube and Slack/freinds before asking for more experienced help
+* Cordinate and organize time with my partner
+* begin designing and learning more advance Js for PocketBase
+### Questions
+* How can I better explain my thought and thinking process so others understand how my planning should be
+* How can I make it so later on if I want to connect more tools to github it is easier
+
 
 
 <!-- 

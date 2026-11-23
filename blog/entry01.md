@@ -15,7 +15,7 @@ This process was really strenous for GoDot required a really specific version wh
 I then add pocketbase which was the same process all over again but unlike godot when creating the new file on github desktop the ``Git_ignore`` option didn't present itself specifically for Pocketbase but did for GoDot. 
 <br>
 ![alt text](<Screenshot 2026-11-16 at 2.47.09 AM.png>)
-
+npm install pocketbase
 # Skills
 Some of the skills I've developed while working on my FP project are organization and communication,. These skills are engaged in my everyday life and not only to help me with this project.
 

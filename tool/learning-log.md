@@ -68,6 +68,10 @@ PocektBase: A backend built for simple and quick connection to game data and pla
 * GoDot: Trying to add GoDot to my github Repository?
     * Fixed the issue which was using the correct version
     * note to self that GoDot .NET is a very different version of GoDot
+    * [Research](https://www.reddit.com/r/godot/comments/1027ngs/how_do_i_go_about_learning_gdscript/)
+     * [GoDot](https://godotengine.org/)
+### 11/17/2026:
+* GoDot: Trying to add GoDot to my github Repository?
     * Was able to connect and start beginning to tinker on GoDot
     * Began learning the GDscript from **Free Code Camp**
     * [Research](https://www.reddit.com/r/godot/comments/1027ngs/how_do_i_go_about_learning_gdscript/)
@@ -75,9 +79,12 @@ PocektBase: A backend built for simple and quick connection to game data and pla
     * [GoDot](https://godotengine.org/)
 
 
-### 11/18-19/2026
+### 11/18/2026
 * PocketBase: PocketBase downloaded?
     * Being the goat that it was, was easily downloaded and cloned into my repository was incorrect
+    * [PocketBase](https://pocketbase.io/)
+### 11/18/2026
+* PocketBase: PocketBase downloaded?
     * with the help of the internet, Mr.Mueller, and School IT guy did my Pocketbase began working in some kind of solution or direction for me.
     * Found out that the the previous installation of pocketbase wasn't the version nor did was it the type of pocketbase I needed for my Js background.
     * [PocketBase](https://pocketbase.io/)

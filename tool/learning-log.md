@@ -104,8 +104,53 @@ PocektBase: A backend built for simple and quick connection to game data and pla
 * begin designing and learning more advance Js for PocketBase
 ### Questions
 * How can I better explain my thought and thinking process so others understand how my planning should be
-* How can I make it so later on if I want to connect more tools to github it is easier
+* How can I make it so later on if I want to connect more tools to github it is easier 
 
+### 11/23/2026:
+* GoDot: How to start coding and using sprites
+    * This time I'm beginning with youtbe videos to learn how to use sprites because without them I wouldn't have a character or the world... 
+    * Well it wasn't to hard to use sprites but the hard part was finding the right images or wait on my partner to create the images.
+    * Learned that GDscript is much like javascript but with a hand guiding me as I don't have to code in things like gravity.
+    * [Learning GDscript](https://school.gdquest.com/courses/learn_2d_gamedev_godot_4/learn_gdscript/learn_gdscript_app#lets-get-started)
+    * [GoDot](https://godotengine.org/)
+    * [beginning and later steps](https://www.youtube.com/watch?v=_eK26atXTds&t=30s)
+    * [story board inspiration](https://www.youtube.com/watch?v=wNNXdoj7cCQ&t=109s)
+    * [Sprite creation](https://www.youtube.com/watch?v=nnjFBARGvYE)
+
+### 11/25/2026
+* PocketBase: Learning how to connect PocketBase with GoDot
+    * So I learned that PocketBase works well with next.js which my partner is using and that it could work well if he also learned how to use next.js to fine tune the PocketBase.
+    * [PocketBase](https://pocketbase.io/)
+    * [Next.js](https://nextjs.org/)
+### 11/26/2026:
+## Challenges
+* GoDot: failed to actually upload and use a sprite in GoDot.
+
+### 11/28/2026
+* PocketBase: Learning how to connect PocketBase with GoDot
+    * there is not set instruction on how to connect
+    * there were a bunch of versions of PocketBase that I could use however only worked with JavaScript
+    * [PocketBase](https://pocketbase.io/)
+
+### 11/29/2026 
+* Story Board Creation
+    * I now have a idea of what I wanted to start with my project which is with a story board and the options the player has.
+    * created a Diagram on paper to show a basic layout on what options the player can choose
+    <br>
+![Storyboard](<New Note.jpeg>)
+
+### AHA moments
+* Through the power of google and AI did I find a solution which was finding within GoDot the plugin section where I can just import the PocketBase SDK into GoDot and have it run there for PocketBase.
+* Figured out how to create new files when trying to create sprites in GoDot
+
+### Things to do next time 
+* Reserch on youtube and Slack/freinds before asking for more experienced help
+* Ask my partner to use Next.js in accordance to PocketBase and game UI
+* begin designing and learning more advance Js for PocketBase
+### Questions
+* How can I make my story board more detailed?
+* How can I make it so later on if I want to connect more tools to github it is easier?
+* how to connect pocketbase as a backend to godot?
 
 
 <!-- 

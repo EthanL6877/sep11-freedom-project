@@ -153,6 +153,56 @@ PocektBase: A backend built for simple and quick connection to game data and pla
 * how to connect pocketbase as a backend to godot?
 
 
+### 12/3/2026:
+* GoDot: movement and world walls
+    * This time I'm beginning with learning how to code the sprite to move
+    * hardest part about making the sprite move was making the sprite transition from one image to the next to make it look like it was turning for the W,A,S,D keys.
+    * Found out that there is another type of sprite that creates borders for the map i'm using andblocks the charcter from moving outside a designated area
+    * I also found a document page for Godot that really helped me navigate the etensive amount of tools in Godot
+    * [Learning GDscript](https://school.gdquest.com/courses/learn_2d_gamedev_godot_4/learn_gdscript/learn_gdscript_app#lets-get-started)
+    * [GoDot](https://godotengine.org/)
+    * [beginning and later steps](https://www.youtube.com/watch?v=_eK26atXTds&t=30s)
+    * [list of features](https://docs.godotengine.org/en/stable/about/list_of_features.html)
+
+
+### 11/4/2026
+* PocketBase: Learning how to use pocketbase
+    * PocketBase can be used to make check points 
+    * could work as a inventory system too 
+    * [PocketBase](https://pocketbase.io/)
+
+### 11/5/2026:
+## Challenges
+* GoDot: Constantly resizing sprites to fit into my set world
+    * make dialougue
+    * make the character face a direction
+
+### 11/5/2026
+* PocketBase: use javascript to restructure it 
+    * there is not set instruction on how to connect
+    * there were a bunch of versions of PocketBase that I could use however only worked with JavaScript
+    * [PocketBase](https://pocketbase.io/)
+
+### 11/6/2026 
+* Integrate my Godot repository into my Freedom Project repository
+    * found out from a website that ** git submodule** is a thing and can be used to upload other reopositories into another one
+    <br>
+[Git submodule](https://www.buildwithmatija.com/blog/git-submodules-nested-repositories-guide)
+
+### AHA moments
+* Through the power of google and AI did I find a solution which was finding within GoDot the plugin section where I can just import the PocketBase SDK into GoDot and have it run there for PocketBase.
+* Figured out how to create new files when trying to create sprites in GoDot that can block and create borders for easier control
+* found out Godot has a dialogue plugin for easier dialogue choices
+
+### Things to do next time 
+* Reserch on youtube and Slack/freinds before asking for more experienced help
+* Ask my partner to use Next.js to make a website that advertises and helps people play our game on a site
+* Learn how to use the diaglogue option
+### Questions
+* How can I make my story board more detailed?
+* How can I add more plug in?
+
+
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc

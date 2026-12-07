@@ -1,0 +1,3 @@
+[submodule "tool/OfficialGogot"]
+	path = tool/OfficialGogot
+	url = git@github.com:EthanL6877/OfficialGogot.git

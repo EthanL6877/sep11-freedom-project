@@ -203,6 +203,55 @@ PocektBase: A backend built for simple and quick connection to game data and pla
 * How can I add more plug in?
 
 
+### 12/7/2026:
+* GoDot: I learned that for character/sprites when animated to turn or walk they required more than 1 image of the character/sprite
+    * must have code to interswitch with the multiple images
+    * I found that in the list of features in the Godotengine docs
+    * instead of the actual characters which I need from my partner I pulled stock images from **pinterest** and **google** 
+    * [pinterest](https://www.pinterest.com/)
+    * [Learning GDscript](https://school.gdquest.com/courses/learn_2d_gamedev_godot_4/learn_gdscript/learn_gdscript_app#lets-get-started)
+    * [GoDot](https://godotengine.org/)
+    * [list of features](https://docs.godotengine.org/en/stable/about/list_of_features.html)
+
+
+### 11/9/2026
+* PocketBase: tried to make it into a inventory and savepoint system
+    * found that pocketbase can be used as a inventory and savepoint system
+    * I was mainly going through the pocketbase forums to find how to do this with godot
+    * [PocketBase](https://pocketbase.io/)
+
+### 11/9/2026:
+## Challenges
+* GoDot: My character wouldn't face the correct way when walking
+    * I would go a direction and it wouldn't turn
+    * ended up getting it to turn but in opposite ways
+* My partner wanted to make an UI for my Godot game
+    * issue being I have to find out how to connect godot and Next.js now
+### 11/10/2026
+* PocketBase: make a inventory and savepoint system
+    * [PocketBase](https://pocketbase.io/)
+
+### 11/11/2026 
+* Was labeling everything down so I would remember future code and what it does 
+    * ended up taking too much time spent a working day just writing comments 😅
+
+### AHA moments
+* I learned that for character/sprites when animated to turn or walk they required more than 1 image of the character/sprite
+* 
+* found out Godot has a dialogue plugin for easier dialogue choices
+
+### Things to do next time 
+* Reserch on youtube and Slack/freinds before asking for more experienced help
+* I have to find out how to connect godot and Next.js now
+* learn how to debug my character directions
+* incorporate a inventory system 
+* learn how to make savepoints
+### Questions
+* Does Next.js code even work directly with Godot or do I have to use more plugsin and other workarounds?
+* What are Muellers thoughts on my project so far?
+* waht to plan out for next week?
+
+
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
